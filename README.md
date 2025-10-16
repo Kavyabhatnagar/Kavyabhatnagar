@@ -16,7 +16,6 @@ Ensuring accessibility, responsive design, and smooth user interaction
 🚀 Currently exploring: Next.js, TypeScript, and deeper CI/CD workflows with GitHub Actions
 🧰 Tech I work with: React.js | Redux | JavaScript | Tailwind CSS | Django | MySQL | Git | GitHub Actions
 
-I’m passionate about crafting interfaces that are not only functional but also intuitive and visually engaging.
 Let’s connect and collaborate!
 
 📫 LinkedIn : https://www.linkedin.com/in/kavya-bhatnagar/
